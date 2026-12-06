@@ -17,7 +17,10 @@ Console.WriteLine("Hello, World!");
 //    .OrderBy(p => p);
 
 //foreach (string person in selectedPeople)
-//    Console.WriteLine(person);
+//    Console.WriteLine(person);4
+
+
+
 
 var persons = new List<Person>
 {
